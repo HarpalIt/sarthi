@@ -1,0 +1,63 @@
+{
+  "name": "sarthi",
+  "displayName": "sarthi",
+  "description": "Professional ASP.NET MVC code snippets for C# — controllers, repositories, interfaces, DI, CRUD, models, services, LINQ, and validation patterns.",
+  "version": "1.0.0",
+  "publisher": "Harpal Patel",
+  "author": {
+    "name": "Harpal Patel"
+  },
+  "license": "MIT",
+  "icon": "images/icon.png",
+  "galleryBanner": {
+    "color": "#512BD4",
+    "theme": "dark"
+  },
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Snippets",
+    "Programming Languages"
+  ],
+  "keywords": [
+    "asp.net",
+    "aspnet",
+    "mvc",
+    "csharp",
+    "c#",
+    "dotnet",
+    ".net",
+    "controller",
+    "repository",
+    "snippets",
+    "entity framework",
+    "linq",
+    "dependency injection"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/HarpalIt/sarthi.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/aspnet-mvc-snippets/issues"
+  },
+  "homepage": "https://github.com/your-username/aspnet-mvc-snippets#readme",
+  "activationEvents": [],
+  "main": "",
+  "contributes": {
+    "snippets": [
+      {
+        "language": "csharp",
+        "path": "./snippets/mvc.code-snippets"
+      }
+    ]
+  },
+  "scripts": {
+    "package": "vsce package",
+    "publish": "vsce publish"
+  },
+  "devDependencies": {
+    "@vscode/vsce": "^2.24.0"
+  }
+}
